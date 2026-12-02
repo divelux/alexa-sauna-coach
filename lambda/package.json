@@ -1,0 +1,12 @@
+{
+  "name": "sauna-coach-by-divelux",
+  "version": "1.0.0",
+  "description": "Alexa skill: sauna heater size, round length, sauna words and temperature conversion. By DIVELUX.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "DIVELUX (https://diveluxsaunahat.com)",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.86.0"
+  }
+}

@@ -1,0 +1,1451 @@
+{
+ "source": "Sauna Glossary 1.0, DIVELUX, CC BY 4.0, https://github.com/divelux/sauna-glossary",
+ "terms": {
+  "sauna": [
+   {
+    "term": "sauna",
+    "spoken": "sauna",
+    "language": "Finnish",
+    "meaning": "The heated room for sweat bathing, and the act of bathing in it",
+    "tradition": "Finnish sauna",
+    "notes": "A Finnish word borrowed into many other languages."
+   },
+   {
+    "term": "サウナ",
+    "spoken": "sauna",
+    "language": "Japanese",
+    "meaning": "Sauna",
+    "tradition": "Japanese sauna",
+    "notes": null
+   },
+   {
+    "term": "サウナー",
+    "spoken": "sauna",
+    "language": "Japanese",
+    "meaning": "A sauna enthusiast",
+    "tradition": "Japanese sauna",
+    "notes": "A Japanese-made English word, 'saunner'."
+   }
+  ],
+  "savusauna": [
+   {
+    "term": "savusauna",
+    "spoken": "savusauna",
+    "language": "Finnish",
+    "meaning": "Smoke sauna: heated by a stove with no chimney, the smoke is let out before bathing",
+    "tradition": "Finnish smoke sauna",
+    "notes": null
+   }
+  ],
+  "kiuas": [
+   {
+    "term": "kiuas",
+    "spoken": "kiuas",
+    "language": "Finnish",
+    "meaning": "Sauna stove topped with stones",
+    "tradition": "Finnish sauna",
+    "notes": "Wood-burning or electric."
+   }
+  ],
+  "kiuaskivet": [
+   {
+    "term": "kiuaskivet",
+    "spoken": "kiuaskivet",
+    "language": "Finnish",
+    "meaning": "Sauna stones, the stones piled on the stove",
+    "tradition": "Finnish sauna",
+    "notes": "Plural of kiuaskivi."
+   }
+  ],
+  "loyly": [
+   {
+    "term": "löyly",
+    "spoken": "loyly",
+    "language": "Finnish",
+    "meaning": "The steam and wave of heat that rises when water is thrown on the hot stones",
+    "tradition": "Finnish sauna",
+    "notes": "Borrowed into other languages; Japanese ロウリュ comes from it."
+   }
+  ],
+  "lauteet": [
+   {
+    "term": "lauteet",
+    "spoken": "lauteet",
+    "language": "Finnish",
+    "meaning": "The raised benches of a sauna",
+    "tradition": "Finnish sauna",
+    "notes": "Plural; the higher the bench, the hotter the air."
+   }
+  ],
+  "kiulu": [
+   {
+    "term": "kiulu",
+    "spoken": "kiulu",
+    "language": "Finnish",
+    "meaning": "Small wooden pail with one long stave as its handle, used for sauna water",
+    "tradition": "Finnish sauna",
+    "notes": null
+   }
+  ],
+  "loylykauha": [
+   {
+    "term": "löylykauha",
+    "spoken": "loylykauha",
+    "language": "Finnish",
+    "meaning": "Ladle for throwing water on the stones",
+    "tradition": "Finnish sauna",
+    "notes": "Often just kauha, 'ladle'."
+   }
+  ],
+  "vihta": [
+   {
+    "term": "vihta",
+    "spoken": "vihta",
+    "language": "Finnish",
+    "meaning": "Bundle of leafy birch twigs used to whisk the skin",
+    "tradition": "Finnish sauna",
+    "notes": "The word used in western Finland."
+   }
+  ],
+  "vasta": [
+   {
+    "term": "vasta",
+    "spoken": "vasta",
+    "language": "Finnish",
+    "meaning": "Bundle of leafy birch twigs used to whisk the skin",
+    "tradition": "Finnish sauna",
+    "notes": "The word used in eastern Finland for the same thing as vihta."
+   }
+  ],
+  "saunahattu": [
+   {
+    "term": "saunahattu",
+    "spoken": "saunahattu",
+    "language": "Finnish",
+    "meaning": "Sauna hat",
+    "tradition": "Finnish sauna",
+    "notes": "Usually wool felt, worn dry. Used by some bathers, not all."
+   }
+  ],
+  "pefletti": [
+   {
+    "term": "pefletti",
+    "spoken": "pefletti",
+    "language": "Finnish",
+    "meaning": "Small seat cover to sit on in the sauna",
+    "tradition": "Finnish sauna",
+    "notes": "Colloquial; the neutral word is laudeliina."
+   }
+  ],
+  "avanto": [
+   {
+    "term": "avanto",
+    "spoken": "avanto",
+    "language": "Finnish",
+    "meaning": "Hole cut in the ice of a lake or the sea, for a cold dip",
+    "tradition": "Finnish sauna",
+    "notes": null
+   }
+  ],
+  "avantouinti": [
+   {
+    "term": "avantouinti",
+    "spoken": "avantouinti",
+    "language": "Finnish",
+    "meaning": "Ice swimming: swimming in a hole cut in the ice",
+    "tradition": "Finnish sauna",
+    "notes": "A general word for winter swimming; often done between sauna rounds."
+   }
+  ],
+  "saunoa": [
+   {
+    "term": "saunoa",
+    "spoken": "saunoa",
+    "language": "Finnish",
+    "meaning": "To take a sauna (verb)",
+    "tradition": "Finnish sauna",
+    "notes": null
+   }
+  ],
+  "saunatonttu": [
+   {
+    "term": "saunatonttu",
+    "spoken": "saunatonttu",
+    "language": "Finnish",
+    "meaning": "The elf of Finnish folklore said to live in the sauna",
+    "tradition": "Finnish sauna",
+    "notes": "It is said to punish those who misbehave there."
+   }
+  ],
+  "saun": [
+   {
+    "term": "saun",
+    "spoken": "saun",
+    "language": "Estonian",
+    "meaning": "Sauna",
+    "tradition": "Estonian sauna",
+    "notes": null
+   }
+  ],
+  "suitsusaun": [
+   {
+    "term": "suitsusaun",
+    "spoken": "suitsusaun",
+    "language": "Estonian",
+    "meaning": "Smoke sauna",
+    "tradition": "Estonian smoke sauna (Võromaa)",
+    "notes": null
+   }
+  ],
+  "savvusann": [
+   {
+    "term": "savvusann",
+    "spoken": "savvusann",
+    "language": "Võro",
+    "meaning": "Smoke sauna",
+    "tradition": "Estonian smoke sauna (Võromaa)",
+    "notes": "The Võro-language name used in the UNESCO listing for Võromaa."
+   }
+  ],
+  "keris": [
+   {
+    "term": "keris",
+    "spoken": "keris",
+    "language": "Estonian",
+    "meaning": "Sauna stove with stones",
+    "tradition": "Estonian sauna",
+    "notes": null
+   }
+  ],
+  "leil": [
+   {
+    "term": "leil",
+    "spoken": "leil",
+    "language": "Estonian",
+    "meaning": "Steam from water thrown on the hot stones",
+    "tradition": "Estonian sauna",
+    "notes": "Cognate of Finnish löyly."
+   }
+  ],
+  "leiliruum": [
+   {
+    "term": "leiliruum",
+    "spoken": "leiliruum",
+    "language": "Estonian",
+    "meaning": "The hot room of a sauna",
+    "tradition": "Estonian sauna",
+    "notes": "Literally 'steam room'."
+   }
+  ],
+  "saunalava": [
+   {
+    "term": "saunalava",
+    "spoken": "saunalava",
+    "language": "Estonian",
+    "meaning": "Raised platform in a sauna for taking the steam and whisking",
+    "tradition": "Estonian sauna",
+    "notes": null
+   }
+  ],
+  "viht": [
+   {
+    "term": "viht",
+    "spoken": "viht",
+    "language": "Estonian",
+    "meaning": "Bundle of leafy twigs used to whisk the skin",
+    "tradition": "Estonian sauna",
+    "notes": null
+   }
+  ],
+  "bastu": [
+   {
+    "term": "bastu",
+    "spoken": "bastu",
+    "language": "Swedish",
+    "meaning": "Sauna",
+    "tradition": "Swedish bastu",
+    "notes": "Short for badstuga, 'bath cabin'."
+   }
+  ],
+  "badstuga": [
+   {
+    "term": "badstuga",
+    "spoken": "badstuga",
+    "language": "Swedish",
+    "meaning": "Bath cabin; the older word that bastu comes from",
+    "tradition": "Swedish bastu",
+    "notes": null
+   }
+  ],
+  "bada_bastu": [
+   {
+    "term": "bada bastu",
+    "spoken": "bada bastu",
+    "language": "Swedish",
+    "meaning": "To take a sauna",
+    "tradition": "Swedish bastu",
+    "notes": "Literally 'to bathe sauna'."
+   }
+  ],
+  "bastuaggregat": [
+   {
+    "term": "bastuaggregat",
+    "spoken": "bastuaggregat",
+    "language": "Swedish",
+    "meaning": "Sauna heater",
+    "tradition": "Swedish bastu",
+    "notes": null
+   }
+  ],
+  "lave": [
+   {
+    "term": "lave",
+    "spoken": "lave",
+    "language": "Swedish",
+    "meaning": "Wooden bench in a sauna",
+    "tradition": "Swedish bastu",
+    "notes": "Also bastulave, a form now used mostly in Finland-Swedish."
+   }
+  ],
+  "kallbadhus": [
+   {
+    "term": "kallbadhus",
+    "spoken": "kallbadhus",
+    "language": "Swedish",
+    "meaning": "Open-air bathhouse built by or over the sea or a lake for cold-water bathing",
+    "tradition": "Swedish bastu",
+    "notes": "Many have a sauna."
+   }
+  ],
+  "badstue": [
+   {
+    "term": "badstue",
+    "spoken": "badstue",
+    "language": "Norwegian",
+    "meaning": "Sauna",
+    "tradition": "Norwegian badstue",
+    "notes": "Also written badstu."
+   }
+  ],
+  "saunagus": [
+   {
+    "term": "saunagus",
+    "spoken": "saunagus",
+    "language": "Danish",
+    "meaning": "Session in which water with essential oils is poured on the stones and the hot air is fanned around",
+    "tradition": "Danish sauna",
+    "notes": "The Danish counterpart of the German Aufguss."
+   }
+  ],
+  "gusmester": [
+   {
+    "term": "gusmester",
+    "spoken": "gusmester",
+    "language": "Danish",
+    "meaning": "The person who performs a saunagus, waving a towel or a fan",
+    "tradition": "Danish sauna",
+    "notes": null
+   }
+  ],
+  "sundlaug": [
+   {
+    "term": "sundlaug",
+    "spoken": "sundlaug",
+    "language": "Icelandic",
+    "meaning": "Swimming pool; in Iceland an outdoor geothermal pool with hot tubs",
+    "tradition": "Icelandic geothermal pool and hot tub",
+    "notes": null
+   }
+  ],
+  "heitur_pottur": [
+   {
+    "term": "heitur pottur",
+    "spoken": "heitur pottur",
+    "language": "Icelandic",
+    "meaning": "Hot tub",
+    "tradition": "Icelandic geothermal pool and hot tub",
+    "notes": "Literally 'hot pot'."
+   }
+  ],
+  "gufubad": [
+   {
+    "term": "gufubað",
+    "spoken": "gufubad",
+    "language": "Icelandic",
+    "meaning": "Steam bath",
+    "tradition": "Icelandic geothermal pool and hot tub",
+    "notes": null
+   }
+  ],
+  "banya": [
+   {
+    "term": "баня",
+    "spoken": "banya",
+    "language": "Russian",
+    "meaning": "Russian steam bath",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "banya_po_chyornomu": [
+   {
+    "term": "баня по-чёрному",
+    "spoken": "banya po chyornomu",
+    "language": "Russian",
+    "meaning": "'Black' banya: smoke-heated, with no chimney",
+    "tradition": "Russian black banya",
+    "notes": null
+   }
+  ],
+  "banya_po_belomu": [
+   {
+    "term": "баня по-белому",
+    "spoken": "banya po belomu",
+    "language": "Russian",
+    "meaning": "'White' banya: the stove has a chimney, so the room stays free of smoke",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "parilka": [
+   {
+    "term": "парилка",
+    "spoken": "parilka",
+    "language": "Russian",
+    "meaning": "The steam room of a banya",
+    "tradition": "Russian banya",
+    "notes": "Also парная (parnaya)."
+   }
+  ],
+  "parnaya": [
+   {
+    "term": "парная",
+    "spoken": "parnaya",
+    "language": "Russian",
+    "meaning": "The steam room of a banya",
+    "tradition": "Russian banya",
+    "notes": "Also парилка (parilka)."
+   }
+  ],
+  "predbannik": [
+   {
+    "term": "предбанник",
+    "spoken": "predbannik",
+    "language": "Russian",
+    "meaning": "The anteroom of a banya, for undressing, resting and tea",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "kamenka": [
+   {
+    "term": "каменка",
+    "spoken": "kamenka",
+    "language": "Russian",
+    "meaning": "The banya stove with its stones",
+    "tradition": "Russian banya",
+    "notes": "From камень, 'stone'."
+   }
+  ],
+  "polok": [
+   {
+    "term": "полок",
+    "spoken": "polok",
+    "language": "Russian",
+    "meaning": "The wide raised bench in the steam room, where bathers steam",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "par": [
+   {
+    "term": "пар",
+    "spoken": "par",
+    "language": "Russian",
+    "meaning": "Steam",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "venik": [
+   {
+    "term": "веник",
+    "spoken": "venik",
+    "language": "Russian",
+    "meaning": "Bundle of leafy twigs (birch, oak, eucalyptus) used to fan and whisk the skin",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "parenie": [
+   {
+    "term": "парение",
+    "spoken": "parenie",
+    "language": "Russian",
+    "meaning": "Steaming and whisking with a venik",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "parilshchik": [
+   {
+    "term": "парильщик",
+    "spoken": "parilshchik",
+    "language": "Russian",
+    "meaning": "The person who steams and whisks bathers",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "banshchik": [
+   {
+    "term": "банщик",
+    "spoken": "banshchik",
+    "language": "Russian",
+    "meaning": "Bathhouse attendant",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "shaika": [
+   {
+    "term": "шайка",
+    "spoken": "shaika",
+    "language": "Russian",
+    "meaning": "Small wooden tub or tin basin with handles, for washing in a banya",
+    "tradition": "Russian banya",
+    "notes": null
+   }
+  ],
+  "bannaya_shapka": [
+   {
+    "term": "банная шапка",
+    "spoken": "bannaya shapka",
+    "language": "Russian",
+    "meaning": "Banya hat",
+    "tradition": "Russian banya",
+    "notes": "Usually wool felt, worn dry. Also шапка для бани (shapka dlya bani)."
+   }
+  ],
+  "s_lyogkim_parom": [
+   {
+    "term": "С лёгким паром!",
+    "spoken": "s lyogkim parom",
+    "language": "Russian",
+    "meaning": "Friendly greeting to someone who has just come out of the banya",
+    "tradition": "Russian banya",
+    "notes": "Literally 'with light steam'. Also said after a bath or shower."
+   }
+  ],
+  "laznia": [
+   {
+    "term": "лазня",
+    "spoken": "laznia",
+    "language": "Ukrainian",
+    "meaning": "Bathhouse, steam bath",
+    "tradition": "Russian banya",
+    "notes": "The Ukrainian word for the same kind of bath."
+   }
+  ],
+  "vinyk": [
+   {
+    "term": "віник",
+    "spoken": "vinyk",
+    "language": "Ukrainian",
+    "meaning": "In a bathhouse, the bundle of leafy twigs used to whisk the skin",
+    "tradition": "Russian banya",
+    "notes": "The everyday meaning is 'broom'."
+   }
+  ],
+  "pirts": [
+   {
+    "term": "pirts",
+    "spoken": "pirts",
+    "language": "Latvian",
+    "meaning": "Latvian sauna",
+    "tradition": "Latvian pirts",
+    "notes": null
+   }
+  ],
+  "melna_pirts": [
+   {
+    "term": "melnā pirts",
+    "spoken": "melna pirts",
+    "language": "Latvian",
+    "meaning": "'Black' sauna: smoke-heated, with no chimney",
+    "tradition": "Latvian pirts",
+    "notes": "Also dūmu pirts, 'smoke sauna'."
+   }
+  ],
+  "pirtnieks": [
+   {
+    "term": "pirtnieks",
+    "spoken": "pirtnieks",
+    "language": "Latvian",
+    "meaning": "Bath master who leads the ritual",
+    "tradition": "Latvian pirts",
+    "notes": null
+   }
+  ],
+  "pirtsslota": [
+   {
+    "term": "pirtsslota",
+    "spoken": "pirtsslota",
+    "language": "Latvian",
+    "meaning": "Bath whisk, usually of birch twigs",
+    "tradition": "Latvian pirts",
+    "notes": "From slota, 'broom'."
+   }
+  ],
+  "gars": [
+   {
+    "term": "gars",
+    "spoken": "gars",
+    "language": "Latvian",
+    "meaning": "Steam, usually the steam in a pirts",
+    "tradition": "Latvian pirts",
+    "notes": "A separate word spelled the same way means 'spirit'."
+   }
+  ],
+  "lava": [
+   {
+    "term": "lāva",
+    "spoken": "lava",
+    "language": "Latvian",
+    "meaning": "Raised board platform in the pirts, usually stepped, for heating up and whisking",
+    "tradition": "Latvian pirts",
+    "notes": null
+   }
+  ],
+  "pirtis": [
+   {
+    "term": "pirtis",
+    "spoken": "pirtis",
+    "language": "Lithuanian",
+    "meaning": "Lithuanian sauna",
+    "tradition": "Lithuanian pirtis",
+    "notes": null
+   }
+  ],
+  "dumine_pirtis": [
+   {
+    "term": "dūminė pirtis",
+    "spoken": "dumine pirtis",
+    "language": "Lithuanian",
+    "meaning": "Smoke sauna: a pirtis with no chimney",
+    "tradition": "Lithuanian pirtis",
+    "notes": null
+   }
+  ],
+  "pirtininkas": [
+   {
+    "term": "pirtininkas",
+    "spoken": "pirtininkas",
+    "language": "Lithuanian",
+    "meaning": "Bath master who leads the session",
+    "tradition": "Lithuanian pirtis",
+    "notes": null
+   }
+  ],
+  "vanta": [
+   {
+    "term": "vanta",
+    "spoken": "vanta",
+    "language": "Lithuanian",
+    "meaning": "Bundle of leafy twigs used to whisk the skin",
+    "tradition": "Lithuanian pirtis",
+    "notes": null
+   }
+  ],
+  "vanojimas": [
+   {
+    "term": "vanojimas",
+    "spoken": "vanojimas",
+    "language": "Lithuanian",
+    "meaning": "Whisking with a vanta",
+    "tradition": "Lithuanian pirtis",
+    "notes": null
+   }
+  ],
+  "garas": [
+   {
+    "term": "garas",
+    "spoken": "garas",
+    "language": "Lithuanian",
+    "meaning": "Steam; in a pirtis, the steam from water poured on the hot stones",
+    "tradition": "Lithuanian pirtis",
+    "notes": null
+   }
+  ],
+  "plautai": [
+   {
+    "term": "plautai",
+    "spoken": "plautai",
+    "language": "Lithuanian",
+    "meaning": "The raised benches of a pirtis, for sitting, lying and whisking",
+    "tradition": "Lithuanian pirtis",
+    "notes": "Plural of plautas."
+   }
+  ],
+  "aufguss": [
+   {
+    "term": "Aufguss",
+    "spoken": "aufguss",
+    "language": "German",
+    "meaning": "Session in which a sauna master pours water, often scented, on the stones and fans the hot air with a towel",
+    "tradition": "German Aufguss sauna",
+    "notes": "Literally 'infusion' or 'pouring on'."
+   }
+  ],
+  "saunameister": [
+   {
+    "term": "Saunameister",
+    "spoken": "saunameister",
+    "language": "German",
+    "meaning": "Sauna master, the person who leads an Aufguss",
+    "tradition": "German Aufguss sauna",
+    "notes": "Also Aufgussmeister."
+   }
+  ],
+  "wedeln": [
+   {
+    "term": "Wedeln",
+    "spoken": "wedeln",
+    "language": "German",
+    "meaning": "Fanning the hot air toward the bathers with a towel during an Aufguss",
+    "tradition": "German Aufguss sauna",
+    "notes": "An everyday verb meaning 'to wave'."
+   }
+  ],
+  "saunagang": [
+   {
+    "term": "Saunagang",
+    "spoken": "saunagang",
+    "language": "German",
+    "meaning": "One round in the sauna",
+    "tradition": "German Aufguss sauna",
+    "notes": null
+   }
+  ],
+  "ruheraum": [
+   {
+    "term": "Ruheraum",
+    "spoken": "ruheraum",
+    "language": "German",
+    "meaning": "Rest room for lying down between rounds",
+    "tradition": "German Aufguss sauna",
+    "notes": null
+   }
+  ],
+  "tauchbecken": [
+   {
+    "term": "Tauchbecken",
+    "spoken": "tauchbecken",
+    "language": "German",
+    "meaning": "Cold plunge pool for cooling off after a sauna round",
+    "tradition": "German Aufguss sauna",
+    "notes": null
+   }
+  ],
+  "dampfbad": [
+   {
+    "term": "Dampfbad",
+    "spoken": "dampfbad",
+    "language": "German",
+    "meaning": "Steam bath",
+    "tradition": "Steam room",
+    "notes": null
+   }
+  ],
+  "biosauna": [
+   {
+    "term": "Biosauna",
+    "spoken": "biosauna",
+    "language": "German",
+    "meaning": "Soft sauna: lower temperature and higher humidity than a Finnish sauna",
+    "tradition": "Bio sauna (soft sauna)",
+    "notes": "Sanarium is a manufacturer's trade name for the same kind of room."
+   }
+  ],
+  "wenik": [
+   {
+    "term": "Wenik",
+    "spoken": "wenik",
+    "language": "German",
+    "meaning": "Bundle of birch twigs used to whisk the body, borrowed from Russian веник",
+    "tradition": "German Aufguss sauna",
+    "notes": null
+   }
+  ],
+  "saunahut": [
+   {
+    "term": "Saunahut",
+    "spoken": "saunahut",
+    "language": "German",
+    "meaning": "Sauna hat",
+    "tradition": "German Aufguss sauna",
+    "notes": "Usually wool felt, worn dry. Also Saunamütze."
+   }
+  ],
+  "opgieting": [
+   {
+    "term": "opgieting",
+    "spoken": "opgieting",
+    "language": "Dutch",
+    "meaning": "Pouring water on the sauna stove, and the session built around it",
+    "tradition": "Dutch sauna",
+    "notes": "The Dutch word for Aufguss."
+   }
+  ],
+  "saunameester": [
+   {
+    "term": "saunameester",
+    "spoken": "saunameester",
+    "language": "Dutch",
+    "meaning": "Sauna master: the staff member who looks after guests and performs the opgieting",
+    "tradition": "Dutch sauna",
+    "notes": null
+   }
+  ],
+  "dompelbad": [
+   {
+    "term": "dompelbad",
+    "spoken": "dompelbad",
+    "language": "Dutch",
+    "meaning": "Cold plunge bath for cooling off after the sauna",
+    "tradition": "Dutch sauna",
+    "notes": null
+   }
+  ],
+  "hamam": [
+   {
+    "term": "hamam",
+    "spoken": "hamam",
+    "language": "Turkish",
+    "meaning": "Turkish bath",
+    "tradition": "Turkish hammam",
+    "notes": "English usually writes hammam, after the Arabic."
+   }
+  ],
+  "kulhan": [
+   {
+    "term": "külhan",
+    "spoken": "kulhan",
+    "language": "Turkish",
+    "meaning": "The furnace that heats the bath's floor, walls and water",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "gobektasi": [
+   {
+    "term": "göbektaşı",
+    "spoken": "gobektasi",
+    "language": "Turkish",
+    "meaning": "The heated marble platform in the middle of the hot room",
+    "tradition": "Turkish hammam",
+    "notes": "Literally 'navel stone'. Also written göbek taşı."
+   }
+  ],
+  "sicaklik": [
+   {
+    "term": "sıcaklık",
+    "spoken": "sicaklik",
+    "language": "Turkish",
+    "meaning": "The hot room of a hamam, where bathers wash",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "sogukluk": [
+   {
+    "term": "soğukluk",
+    "spoken": "sogukluk",
+    "language": "Turkish",
+    "meaning": "The cool room for resting",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "camekan": [
+   {
+    "term": "camekân",
+    "spoken": "camekan",
+    "language": "Turkish",
+    "meaning": "The glazed changing room of a hamam",
+    "tradition": "Turkish hammam",
+    "notes": "In everyday Turkish the word now mostly means a shop window."
+   }
+  ],
+  "kurna": [
+   {
+    "term": "kurna",
+    "spoken": "kurna",
+    "language": "Turkish",
+    "meaning": "Round marble or stone basin under the tap, where the water collects",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "hamam_tasi": [
+   {
+    "term": "hamam tası",
+    "spoken": "hamam tasi",
+    "language": "Turkish",
+    "meaning": "Shallow bowl for scooping water from the basin and pouring it over the body",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "kese": [
+   {
+    "term": "kese",
+    "spoken": "kese",
+    "language": "Turkish",
+    "meaning": "Coarse mitt for scrubbing the skin",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "pestemal": [
+   {
+    "term": "peştemal",
+    "spoken": "pestemal",
+    "language": "Turkish",
+    "meaning": "Flat-woven cotton wrap worn in the hamam",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "nalin": [
+   {
+    "term": "nalın",
+    "spoken": "nalin",
+    "language": "Turkish",
+    "meaning": "Wooden clogs worn on the wet floor",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "tellak": [
+   {
+    "term": "tellak",
+    "spoken": "tellak",
+    "language": "Turkish",
+    "meaning": "Male bath attendant who scrubs and washes bathers",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "natir": [
+   {
+    "term": "natır",
+    "spoken": "natir",
+    "language": "Turkish",
+    "meaning": "Female bath attendant",
+    "tradition": "Turkish hammam",
+    "notes": null
+   }
+  ],
+  "hammam": [
+   {
+    "term": "حمّام",
+    "spoken": "hammam",
+    "language": "Arabic",
+    "meaning": "Bath, bathhouse",
+    "tradition": "Moroccan hammam",
+    "notes": "The word behind English hammam and Turkish hamam."
+   }
+  ],
+  "sabun_baladi": [
+   {
+    "term": "صابون بلدي",
+    "spoken": "sabun baladi",
+    "language": "Arabic",
+    "meaning": "Soft black soap made from olive oil",
+    "tradition": "Moroccan hammam",
+    "notes": "Known by its French-Moroccan name savon beldi."
+   }
+  ],
+  "ghasul": [
+   {
+    "term": "غاسول",
+    "spoken": "ghasul",
+    "language": "Arabic",
+    "meaning": "Mineral clay used to wash the skin and hair",
+    "tradition": "Moroccan hammam",
+    "notes": "Written rhassoul or ghassoul in English."
+   }
+  ],
+  "savon_noir": [
+   {
+    "term": "savon noir",
+    "spoken": "savon noir",
+    "language": "French",
+    "meaning": "Soft soap made from vegetable oil and potash; in a hammam, the black olive soap used before the scrub",
+    "tradition": "Moroccan hammam",
+    "notes": "Literally 'black soap'."
+   }
+  ],
+  "gant_de_kessa": [
+   {
+    "term": "gant de kessa",
+    "spoken": "gant de kessa",
+    "language": "French",
+    "meaning": "Rough Moroccan scrubbing glove used in hammams",
+    "tradition": "Moroccan hammam",
+    "notes": "Kessa is the French spelling of the Arabic word for the glove."
+   }
+  ],
+  "kis": [
+   {
+    "term": "كيس",
+    "spoken": "kis",
+    "language": "Arabic",
+    "meaning": "Coarse cloth mitt used to rub off dead skin after the black soap",
+    "tradition": "Moroccan hammam",
+    "notes": "Literally 'bag'. Written kessa in French and English."
+   }
+  ],
+  "gogirdis_abano": [
+   {
+    "term": "გოგირდის აბანო",
+    "spoken": "gogirdis abano",
+    "language": "Georgian",
+    "meaning": "Sulfur bath",
+    "tradition": "Georgian sulfur bath",
+    "notes": "The domed bathhouses of Tbilisi's Abanotubani district."
+   }
+  ],
+  "kisa": [
+   {
+    "term": "ქისა",
+    "spoken": "kisa",
+    "language": "Georgian",
+    "meaning": "Fingerless mitt of coarse cloth for rubbing the body in the bath",
+    "tradition": "Georgian sulfur bath",
+    "notes": "Variant: ქესა (kesa). The first meaning of the word is 'purse'."
+   }
+  ],
+  "mekise": [
+   {
+    "term": "მექისე",
+    "spoken": "mekise",
+    "language": "Georgian",
+    "meaning": "Bath attendant who gives the scrub with the kisa",
+    "tradition": "Georgian sulfur bath",
+    "notes": null
+   }
+  ],
+  "thermae": [
+   {
+    "term": "thermae",
+    "spoken": "thermae",
+    "language": "Latin",
+    "meaning": "Large public bath complex",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "balneae": [
+   {
+    "term": "balneae",
+    "spoken": "balneae",
+    "language": "Latin",
+    "meaning": "Baths, usually smaller ones",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "apodyterium": [
+   {
+    "term": "apodyterium",
+    "spoken": "apodyterium",
+    "language": "Latin",
+    "meaning": "Changing room",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "tepidarium": [
+   {
+    "term": "tepidarium",
+    "spoken": "tepidarium",
+    "language": "Latin",
+    "meaning": "Warm room",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "caldarium": [
+   {
+    "term": "caldarium",
+    "spoken": "caldarium",
+    "language": "Latin",
+    "meaning": "Hot room",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "frigidarium": [
+   {
+    "term": "frigidarium",
+    "spoken": "frigidarium",
+    "language": "Latin",
+    "meaning": "Cold room with a cold plunge",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "laconicum": [
+   {
+    "term": "laconicum",
+    "spoken": "laconicum",
+    "language": "Latin",
+    "meaning": "Dry sweating room",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "sudatorium": [
+   {
+    "term": "sudatorium",
+    "spoken": "sudatorium",
+    "language": "Latin",
+    "meaning": "Vaulted sweating room",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "natatio": [
+   {
+    "term": "natatio",
+    "spoken": "natatio",
+    "language": "Latin",
+    "meaning": "Swimming pool, the open-air pool of a bath complex",
+    "tradition": "Roman baths (historical)",
+    "notes": null
+   }
+  ],
+  "hypocaustum": [
+   {
+    "term": "hypocaustum",
+    "spoken": "hypocaustum",
+    "language": "Latin",
+    "meaning": "Underfloor heating system",
+    "tradition": "Roman baths (historical)",
+    "notes": "English: hypocaust."
+   }
+  ],
+  "strigilis": [
+   {
+    "term": "strigilis",
+    "spoken": "strigilis",
+    "language": "Latin",
+    "meaning": "Curved scraper for removing oil and sweat from the skin",
+    "tradition": "Roman baths (historical)",
+    "notes": "English: strigil."
+   }
+  ],
+  "teach_allais": [
+   {
+    "term": "teach allais",
+    "spoken": "teach allais",
+    "language": "Irish",
+    "meaning": "Sweat house",
+    "tradition": "Irish sweat house (historical)",
+    "notes": "Literally 'house of sweat'."
+   }
+  ],
+  "sento": [
+   {
+    "term": "銭湯",
+    "spoken": "sento",
+    "language": "Japanese",
+    "meaning": "Neighborhood public bathhouse",
+    "tradition": "Japanese sento",
+    "notes": null
+   }
+  ],
+  "onsen": [
+   {
+    "term": "温泉",
+    "spoken": "onsen",
+    "language": "Japanese",
+    "meaning": "Hot spring, and the baths fed by one",
+    "tradition": "Japanese onsen",
+    "notes": null
+   }
+  ],
+  "rotenburo": [
+   {
+    "term": "露天風呂",
+    "spoken": "rotenburo",
+    "language": "Japanese",
+    "meaning": "Open-air bath",
+    "tradition": "Japanese onsen",
+    "notes": null
+   }
+  ],
+  "ganban_yoku": [
+   {
+    "term": "岩盤浴",
+    "spoken": "ganban yoku",
+    "language": "Japanese",
+    "meaning": "Bedrock bathing: lying on stone slabs warmed to about 40 °C",
+    "tradition": "Japanese sauna",
+    "notes": null
+   }
+  ],
+  "mizuburo": [
+   {
+    "term": "水風呂",
+    "spoken": "mizuburo",
+    "language": "Japanese",
+    "meaning": "Cold-water bath taken after the sauna",
+    "tradition": "Japanese sauna",
+    "notes": null
+   }
+  ],
+  "gaikiyoku": [
+   {
+    "term": "外気浴",
+    "spoken": "gaikiyoku",
+    "language": "Japanese",
+    "meaning": "Resting in the open air after the cold bath",
+    "tradition": "Japanese sauna",
+    "notes": null
+   }
+  ],
+  "totonou": [
+   {
+    "term": "ととのう",
+    "spoken": "totonou",
+    "language": "Japanese",
+    "meaning": "The settled, relaxed state after repeating sauna, cold bath and rest",
+    "tradition": "Japanese sauna",
+    "notes": "A sauna slang use of a verb meaning 'to be put in order'."
+   }
+  ],
+  "roryu": [
+   {
+    "term": "ロウリュ",
+    "spoken": "roryu",
+    "language": "Japanese",
+    "meaning": "Pouring water on the hot sauna stones for steam, or that steam",
+    "tradition": "Japanese sauna",
+    "notes": "From Finnish löyly. Also written ロウリュウ."
+   }
+  ],
+  "aufugusu": [
+   {
+    "term": "アウフグース",
+    "spoken": "aufugusu",
+    "language": "Japanese",
+    "meaning": "Aufguss: staff fan the steam toward bathers with towels",
+    "tradition": "Japanese sauna",
+    "notes": "From German Aufguss."
+   }
+  ],
+  "neppashi": [
+   {
+    "term": "熱波師",
+    "spoken": "neppashi",
+    "language": "Japanese",
+    "meaning": "'Heat-wave master': the person who fans hot air at the bathers",
+    "tradition": "Japanese sauna",
+    "notes": "The Japanese name for an Aufguss performer."
+   }
+  ],
+  "sameshi": [
+   {
+    "term": "サ飯",
+    "spoken": "sameshi",
+    "language": "Japanese",
+    "meaning": "'Sauna meal': the food eaten after a sauna",
+    "tradition": "Japanese sauna",
+    "notes": "Short for サウナ飯."
+   }
+  ],
+  "sauna_hatto": [
+   {
+    "term": "サウナハット",
+    "spoken": "sauna hatto",
+    "language": "Japanese",
+    "meaning": "Sauna hat",
+    "tradition": "Japanese sauna",
+    "notes": "Wool felt or cotton terry."
+   }
+  ],
+  "tenugui": [
+   {
+    "term": "手ぬぐい",
+    "spoken": "tenugui",
+    "language": "Japanese",
+    "meaning": "Thin cotton hand towel",
+    "tradition": "Japanese sento",
+    "notes": "Often folded on top of the head to keep it out of the bath water."
+   }
+  ],
+  "jjimjilbang": [
+   {
+    "term": "찜질방",
+    "spoken": "jjimjilbang",
+    "language": "Korean",
+    "meaning": "Large bathhouse with heated rooms, baths and a shared lounge",
+    "tradition": "Korean jjimjilbang",
+    "notes": null
+   }
+  ],
+  "hanjeungmak": [
+   {
+    "term": "한증막",
+    "spoken": "hanjeungmak",
+    "language": "Korean",
+    "meaning": "Traditional dome-shaped kiln sauna",
+    "tradition": "Korean hanjeungmak",
+    "notes": null
+   }
+  ],
+  "bulgama": [
+   {
+    "term": "불가마",
+    "spoken": "bulgama",
+    "language": "Korean",
+    "meaning": "'Fire kiln': a very hot kiln room in a jjimjilbang",
+    "tradition": "Korean jjimjilbang",
+    "notes": null
+   }
+  ],
+  "mogyoktang": [
+   {
+    "term": "목욕탕",
+    "spoken": "mogyoktang",
+    "language": "Korean",
+    "meaning": "Public bathhouse",
+    "tradition": "Korean jjimjilbang",
+    "notes": null
+   }
+  ],
+  "naengtang": [
+   {
+    "term": "냉탕",
+    "spoken": "naengtang",
+    "language": "Korean",
+    "meaning": "Cold pool",
+    "tradition": "Korean jjimjilbang",
+    "notes": null
+   }
+  ],
+  "sesin": [
+   {
+    "term": "세신",
+    "spoken": "sesin",
+    "language": "Korean",
+    "meaning": "Full-body scrub given by an attendant",
+    "tradition": "Korean jjimjilbang",
+    "notes": "Often romanized seshin."
+   }
+  ],
+  "ttaemiri": [
+   {
+    "term": "때밀이",
+    "spoken": "ttaemiri",
+    "language": "Korean",
+    "meaning": "Bathhouse worker who scrubs the dirt off bathers",
+    "tradition": "Korean jjimjilbang",
+    "notes": "Also called 세신사 (sesinsa)."
+   }
+  ],
+  "itaeri_tawol": [
+   {
+    "term": "이태리타월",
+    "spoken": "itaeri tawol",
+    "language": "Korean",
+    "meaning": "'Italy towel': the coarse cloth used for scrubbing the skin",
+    "tradition": "Korean jjimjilbang",
+    "notes": "The name comes from a brand. Also written 이태리 타올."
+   }
+  ],
+  "yangmeori": [
+   {
+    "term": "양머리",
+    "spoken": "yangmeori",
+    "language": "Korean",
+    "meaning": "'Sheep head': a towel folded with a roll over each ear",
+    "tradition": "Korean jjimjilbang",
+    "notes": "A playful custom, not a heat hat."
+   }
+  ],
+  "sikhye": [
+   {
+    "term": "식혜",
+    "spoken": "sikhye",
+    "language": "Korean",
+    "meaning": "Sweet rice drink served cold",
+    "tradition": "Korean jjimjilbang",
+    "notes": null
+   }
+  ],
+  "maekbanseok_gyeran": [
+   {
+    "term": "맥반석 계란",
+    "spoken": "maekbanseok gyeran",
+    "language": "Korean",
+    "meaning": "Eggs baked on hot stones, a jjimjilbang snack",
+    "tradition": "Korean jjimjilbang",
+    "notes": null
+   }
+  ],
+  "inipi": [
+   {
+    "term": "inípi",
+    "spoken": "inipi",
+    "language": "Lakota",
+    "meaning": "The Lakota purification ceremony held in a sweat lodge",
+    "tradition": "Native American sweat lodge",
+    "notes": "Also iníkaǧapi. A sacred ceremony, not a recreational bath. Listed for reference only."
+   }
+  ],
+  "temazcalli": [
+   {
+    "term": "temazcalli",
+    "spoken": "temazcalli",
+    "language": "Nahuatl",
+    "meaning": "Sweat house, sweat bath",
+    "tradition": "Temazcal",
+    "notes": "From calli, 'house'; the first part is explained as 'to bathe' or as 'heat'. Spanish: temazcal."
+   }
+  ],
+  "temazcal": [
+   {
+    "term": "temazcal",
+    "spoken": "temazcal",
+    "language": "Spanish",
+    "meaning": "Mesoamerican sweat house, and the ceremony held in it",
+    "tradition": "Temazcal",
+    "notes": "From Nahuatl temazcalli."
+   }
+  ],
+  "temazcalero": [
+   {
+    "term": "temazcalero",
+    "spoken": "temazcalero",
+    "language": "Spanish",
+    "meaning": "The person who leads a temazcal",
+    "tradition": "Temazcal",
+    "notes": "Feminine: temazcalera."
+   }
+  ],
+  "bagno_turco": [
+   {
+    "term": "bagno turco",
+    "spoken": "bagno turco",
+    "language": "Italian",
+    "meaning": "Turkish bath",
+    "tradition": "Turkish hammam",
+    "notes": "Synonym: hammam."
+   }
+  ]
+ }
+}

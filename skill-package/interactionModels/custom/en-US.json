@@ -1,0 +1,1485 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "sauna coach",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": []
+        },
+        {
+          "name": "HeaterSizeIntent",
+          "slots": [
+            {
+              "name": "length",
+              "type": "AMAZON.NUMBER",
+              "samples": [
+                "{length}",
+                "{length} {unit}",
+                "it is {length} {unit} long",
+                "{length} {unit} long"
+              ]
+            },
+            {
+              "name": "width",
+              "type": "AMAZON.NUMBER",
+              "samples": [
+                "{width}",
+                "{width} {unit}",
+                "it is {width} {unit} wide",
+                "{width} {unit} wide"
+              ]
+            },
+            {
+              "name": "height",
+              "type": "AMAZON.NUMBER",
+              "samples": [
+                "{height}",
+                "{height} {unit}",
+                "it is {height} {unit} high",
+                "{height} {unit} tall",
+                "the ceiling is {height} {unit}"
+              ]
+            },
+            {
+              "name": "unit",
+              "type": "LengthUnit"
+            }
+          ],
+          "samples": [
+            "what size heater do I need",
+            "what size heater do I need for my sauna",
+            "how big a heater do I need",
+            "size a heater",
+            "size my sauna heater",
+            "heater size",
+            "how many kilowatts do I need",
+            "how much heater power do I need",
+            "heater size for a {length} by {width} by {height} {unit} sauna",
+            "heater size for a {length} by {width} by {height} sauna",
+            "my sauna is {length} by {width} by {height} {unit}",
+            "my sauna is {length} by {width} by {height}",
+            "my sauna is {length} by {width} {unit} and {height} {unit} high",
+            "my sauna is {length} by {width} {unit}",
+            "what heater do I need for a {length} by {width} {unit} sauna",
+            "what size heater for a {length} by {width} by {height} {unit} room"
+          ]
+        },
+        {
+          "name": "HeaterVolumeIntent",
+          "slots": [
+            {
+              "name": "volume",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "volumeUnit",
+              "type": "VolumeUnit"
+            }
+          ],
+          "samples": [
+            "my sauna is {volume} {volumeUnit}",
+            "heater size for {volume} {volumeUnit}",
+            "what size heater for {volume} {volumeUnit}",
+            "what size heater do I need for {volume} {volumeUnit}",
+            "how many kilowatts for {volume} {volumeUnit}",
+            "the room is {volume} {volumeUnit}",
+            "{volume} {volumeUnit}"
+          ]
+        },
+        {
+          "name": "RoundAdviceIntent",
+          "slots": [
+            {
+              "name": "level",
+              "type": "ExperienceLevel",
+              "samples": [
+                "{level}",
+                "I am a {level}",
+                "I am {level}",
+                "I'm a {level}"
+              ]
+            },
+            {
+              "name": "saunaType",
+              "type": "SaunaType"
+            }
+          ],
+          "samples": [
+            "how long should a round be",
+            "how long should I stay in",
+            "how long should I stay in the sauna",
+            "how long is a sauna round",
+            "round timer",
+            "time a round",
+            "plan a session",
+            "plan my sauna session",
+            "how many rounds should I do",
+            "how long should I stay in the {saunaType}",
+            "how long is a round in a {saunaType}",
+            "how long should a {level} stay in the sauna",
+            "I am a {level}",
+            "I am {level}",
+            "plan a session for a {level}",
+            "round timer for a {level}",
+            "how long should a {level} stay in the {saunaType}",
+            "plan a {saunaType} session"
+          ]
+        },
+        {
+          "name": "GlossaryIntent",
+          "slots": [
+            {
+              "name": "term",
+              "type": "GlossaryTerm"
+            }
+          ],
+          "samples": [
+            "what does {term} mean",
+            "what is {term}",
+            "what is a {term}",
+            "what is the {term}",
+            "define {term}",
+            "meaning of {term}",
+            "what is the meaning of {term}",
+            "tell me about {term}",
+            "explain {term}",
+            "look up {term}",
+            "sauna word {term}"
+          ]
+        },
+        {
+          "name": "ConvertTemperatureIntent",
+          "slots": [
+            {
+              "name": "degrees",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "fromUnit",
+              "type": "TemperatureUnit"
+            },
+            {
+              "name": "toUnit",
+              "type": "TemperatureUnit"
+            }
+          ],
+          "samples": [
+            "convert {degrees} degrees {fromUnit}",
+            "convert {degrees} {fromUnit}",
+            "convert {degrees} degrees {fromUnit} to {toUnit}",
+            "convert {degrees} {fromUnit} to {toUnit}",
+            "what is {degrees} degrees {fromUnit} in {toUnit}",
+            "what is {degrees} {fromUnit} in {toUnit}",
+            "what is {degrees} degrees {fromUnit}",
+            "how much is {degrees} degrees {fromUnit}",
+            "{degrees} degrees {fromUnit} in {toUnit}",
+            "{degrees} degrees {fromUnit}",
+            "convert a temperature",
+            "convert temperature"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "LengthUnit",
+          "values": [
+            {
+              "id": "ft",
+              "name": {
+                "value": "feet",
+                "synonyms": [
+                  "foot",
+                  "ft"
+                ]
+              }
+            },
+            {
+              "id": "m",
+              "name": {
+                "value": "meters",
+                "synonyms": [
+                  "meter",
+                  "metres",
+                  "metre",
+                  "m"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "VolumeUnit",
+          "values": [
+            {
+              "id": "cuft",
+              "name": {
+                "value": "cubic feet",
+                "synonyms": [
+                  "cubic foot",
+                  "cu ft",
+                  "cubic ft"
+                ]
+              }
+            },
+            {
+              "id": "m3",
+              "name": {
+                "value": "cubic meters",
+                "synonyms": [
+                  "cubic meter",
+                  "cubic metres",
+                  "cubic metre"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "TemperatureUnit",
+          "values": [
+            {
+              "id": "f",
+              "name": {
+                "value": "fahrenheit",
+                "synonyms": [
+                  "degrees fahrenheit",
+                  "f"
+                ]
+              }
+            },
+            {
+              "id": "c",
+              "name": {
+                "value": "celsius",
+                "synonyms": [
+                  "centigrade",
+                  "degrees celsius",
+                  "c"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "ExperienceLevel",
+          "values": [
+            {
+              "id": "new",
+              "name": {
+                "value": "beginner",
+                "synonyms": [
+                  "new",
+                  "first timer",
+                  "first time",
+                  "newbie",
+                  "new to sauna",
+                  "novice",
+                  "beginners"
+                ]
+              }
+            },
+            {
+              "id": "regular",
+              "name": {
+                "value": "regular",
+                "synonyms": [
+                  "regular bather",
+                  "intermediate",
+                  "a few times a month",
+                  "occasional"
+                ]
+              }
+            },
+            {
+              "id": "seasoned",
+              "name": {
+                "value": "seasoned",
+                "synonyms": [
+                  "experienced",
+                  "expert",
+                  "veteran",
+                  "advanced",
+                  "seasoned bather",
+                  "every week"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "SaunaType",
+          "values": [
+            {
+              "id": "dry",
+              "name": {
+                "value": "dry sauna",
+                "synonyms": [
+                  "sauna",
+                  "finnish sauna",
+                  "traditional sauna",
+                  "dry",
+                  "electric sauna",
+                  "wood sauna"
+                ]
+              }
+            },
+            {
+              "id": "loyly",
+              "name": {
+                "value": "sauna with steam",
+                "synonyms": [
+                  "loyly",
+                  "finnish sauna with loyly",
+                  "sauna with water on the stones",
+                  "wet sauna"
+                ]
+              }
+            },
+            {
+              "id": "banya",
+              "name": {
+                "value": "banya",
+                "synonyms": [
+                  "russian banya",
+                  "russian sauna",
+                  "bathhouse"
+                ]
+              }
+            },
+            {
+              "id": "steam",
+              "name": {
+                "value": "steam room",
+                "synonyms": [
+                  "hammam",
+                  "turkish bath",
+                  "steam bath",
+                  "steam"
+                ]
+              }
+            },
+            {
+              "id": "infrared",
+              "name": {
+                "value": "infrared sauna",
+                "synonyms": [
+                  "infrared",
+                  "infrared cabin",
+                  "far infrared sauna"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "GlossaryTerm",
+          "values": [
+            {
+              "id": "apodyterium",
+              "name": {
+                "value": "apodyterium",
+                "synonyms": [
+                  "changing room"
+                ]
+              }
+            },
+            {
+              "id": "aufguss",
+              "name": {
+                "value": "aufguss"
+              }
+            },
+            {
+              "id": "aufugusu",
+              "name": {
+                "value": "aufugusu"
+              }
+            },
+            {
+              "id": "avanto",
+              "name": {
+                "value": "avanto"
+              }
+            },
+            {
+              "id": "avantouinti",
+              "name": {
+                "value": "avantouinti",
+                "synonyms": [
+                  "ice swimming"
+                ]
+              }
+            },
+            {
+              "id": "bada_bastu",
+              "name": {
+                "value": "bada bastu"
+              }
+            },
+            {
+              "id": "badstue",
+              "name": {
+                "value": "badstue"
+              }
+            },
+            {
+              "id": "badstuga",
+              "name": {
+                "value": "badstuga",
+                "synonyms": [
+                  "bath cabin"
+                ]
+              }
+            },
+            {
+              "id": "bagno_turco",
+              "name": {
+                "value": "bagno turco"
+              }
+            },
+            {
+              "id": "balneae",
+              "name": {
+                "value": "balneae",
+                "synonyms": [
+                  "baths"
+                ]
+              }
+            },
+            {
+              "id": "bannaya_shapka",
+              "name": {
+                "value": "bannaya shapka",
+                "synonyms": [
+                  "banya hat"
+                ]
+              }
+            },
+            {
+              "id": "banshchik",
+              "name": {
+                "value": "banshchik",
+                "synonyms": [
+                  "bathhouse attendant"
+                ]
+              }
+            },
+            {
+              "id": "banya",
+              "name": {
+                "value": "banya",
+                "synonyms": [
+                  "russian steam bath"
+                ]
+              }
+            },
+            {
+              "id": "banya_po_belomu",
+              "name": {
+                "value": "banya po belomu",
+                "synonyms": [
+                  "white banya"
+                ]
+              }
+            },
+            {
+              "id": "banya_po_chyornomu",
+              "name": {
+                "value": "banya po chyornomu",
+                "synonyms": [
+                  "black banya"
+                ]
+              }
+            },
+            {
+              "id": "bastu",
+              "name": {
+                "value": "bastu"
+              }
+            },
+            {
+              "id": "bastuaggregat",
+              "name": {
+                "value": "bastuaggregat",
+                "synonyms": [
+                  "sauna heater"
+                ]
+              }
+            },
+            {
+              "id": "biosauna",
+              "name": {
+                "value": "biosauna",
+                "synonyms": [
+                  "soft sauna"
+                ]
+              }
+            },
+            {
+              "id": "bulgama",
+              "name": {
+                "value": "bulgama",
+                "synonyms": [
+                  "fire kiln"
+                ]
+              }
+            },
+            {
+              "id": "caldarium",
+              "name": {
+                "value": "caldarium",
+                "synonyms": [
+                  "hot room"
+                ]
+              }
+            },
+            {
+              "id": "camekan",
+              "name": {
+                "value": "camekan"
+              }
+            },
+            {
+              "id": "dampfbad",
+              "name": {
+                "value": "dampfbad"
+              }
+            },
+            {
+              "id": "dompelbad",
+              "name": {
+                "value": "dompelbad"
+              }
+            },
+            {
+              "id": "dumine_pirtis",
+              "name": {
+                "value": "dumine pirtis"
+              }
+            },
+            {
+              "id": "frigidarium",
+              "name": {
+                "value": "frigidarium"
+              }
+            },
+            {
+              "id": "gaikiyoku",
+              "name": {
+                "value": "gaikiyoku"
+              }
+            },
+            {
+              "id": "ganban_yoku",
+              "name": {
+                "value": "ganban yoku",
+                "synonyms": [
+                  "bedrock bathing"
+                ]
+              }
+            },
+            {
+              "id": "gant_de_kessa",
+              "name": {
+                "value": "gant de kessa"
+              }
+            },
+            {
+              "id": "garas",
+              "name": {
+                "value": "garas"
+              }
+            },
+            {
+              "id": "gars",
+              "name": {
+                "value": "gars"
+              }
+            },
+            {
+              "id": "ghasul",
+              "name": {
+                "value": "ghasul"
+              }
+            },
+            {
+              "id": "gobektasi",
+              "name": {
+                "value": "gobektasi"
+              }
+            },
+            {
+              "id": "gogirdis_abano",
+              "name": {
+                "value": "gogirdis abano",
+                "synonyms": [
+                  "sulfur bath"
+                ]
+              }
+            },
+            {
+              "id": "gufubad",
+              "name": {
+                "value": "gufubad"
+              }
+            },
+            {
+              "id": "gusmester",
+              "name": {
+                "value": "gusmester"
+              }
+            },
+            {
+              "id": "hamam",
+              "name": {
+                "value": "hamam"
+              }
+            },
+            {
+              "id": "hamam_tasi",
+              "name": {
+                "value": "hamam tasi"
+              }
+            },
+            {
+              "id": "hammam",
+              "name": {
+                "value": "hammam",
+                "synonyms": [
+                  "bath"
+                ]
+              }
+            },
+            {
+              "id": "hanjeungmak",
+              "name": {
+                "value": "hanjeungmak"
+              }
+            },
+            {
+              "id": "heitur_pottur",
+              "name": {
+                "value": "heitur pottur",
+                "synonyms": [
+                  "hot tub"
+                ]
+              }
+            },
+            {
+              "id": "hypocaustum",
+              "name": {
+                "value": "hypocaustum",
+                "synonyms": [
+                  "underfloor heating system"
+                ]
+              }
+            },
+            {
+              "id": "inipi",
+              "name": {
+                "value": "inipi"
+              }
+            },
+            {
+              "id": "itaeri_tawol",
+              "name": {
+                "value": "itaeri tawol",
+                "synonyms": [
+                  "italy towel"
+                ]
+              }
+            },
+            {
+              "id": "jjimjilbang",
+              "name": {
+                "value": "jjimjilbang"
+              }
+            },
+            {
+              "id": "kallbadhus",
+              "name": {
+                "value": "kallbadhus"
+              }
+            },
+            {
+              "id": "kamenka",
+              "name": {
+                "value": "kamenka"
+              }
+            },
+            {
+              "id": "keris",
+              "name": {
+                "value": "keris"
+              }
+            },
+            {
+              "id": "kese",
+              "name": {
+                "value": "kese"
+              }
+            },
+            {
+              "id": "kis",
+              "name": {
+                "value": "kis"
+              }
+            },
+            {
+              "id": "kisa",
+              "name": {
+                "value": "kisa"
+              }
+            },
+            {
+              "id": "kiuas",
+              "name": {
+                "value": "kiuas"
+              }
+            },
+            {
+              "id": "kiuaskivet",
+              "name": {
+                "value": "kiuaskivet",
+                "synonyms": [
+                  "sauna stones"
+                ]
+              }
+            },
+            {
+              "id": "kiulu",
+              "name": {
+                "value": "kiulu"
+              }
+            },
+            {
+              "id": "kulhan",
+              "name": {
+                "value": "kulhan"
+              }
+            },
+            {
+              "id": "kurna",
+              "name": {
+                "value": "kurna"
+              }
+            },
+            {
+              "id": "laconicum",
+              "name": {
+                "value": "laconicum",
+                "synonyms": [
+                  "dry sweating room"
+                ]
+              }
+            },
+            {
+              "id": "lauteet",
+              "name": {
+                "value": "lauteet"
+              }
+            },
+            {
+              "id": "lava",
+              "name": {
+                "value": "lava"
+              }
+            },
+            {
+              "id": "lave",
+              "name": {
+                "value": "lave"
+              }
+            },
+            {
+              "id": "laznia",
+              "name": {
+                "value": "laznia",
+                "synonyms": [
+                  "bathhouse"
+                ]
+              }
+            },
+            {
+              "id": "leil",
+              "name": {
+                "value": "leil"
+              }
+            },
+            {
+              "id": "leiliruum",
+              "name": {
+                "value": "leiliruum"
+              }
+            },
+            {
+              "id": "loyly",
+              "name": {
+                "value": "loyly"
+              }
+            },
+            {
+              "id": "loylykauha",
+              "name": {
+                "value": "loylykauha"
+              }
+            },
+            {
+              "id": "maekbanseok_gyeran",
+              "name": {
+                "value": "maekbanseok gyeran"
+              }
+            },
+            {
+              "id": "mekise",
+              "name": {
+                "value": "mekise"
+              }
+            },
+            {
+              "id": "melna_pirts",
+              "name": {
+                "value": "melna pirts",
+                "synonyms": [
+                  "black sauna"
+                ]
+              }
+            },
+            {
+              "id": "mizuburo",
+              "name": {
+                "value": "mizuburo"
+              }
+            },
+            {
+              "id": "mogyoktang",
+              "name": {
+                "value": "mogyoktang",
+                "synonyms": [
+                  "public bathhouse"
+                ]
+              }
+            },
+            {
+              "id": "naengtang",
+              "name": {
+                "value": "naengtang",
+                "synonyms": [
+                  "cold pool"
+                ]
+              }
+            },
+            {
+              "id": "nalin",
+              "name": {
+                "value": "nalin"
+              }
+            },
+            {
+              "id": "natatio",
+              "name": {
+                "value": "natatio"
+              }
+            },
+            {
+              "id": "natir",
+              "name": {
+                "value": "natir",
+                "synonyms": [
+                  "female bath attendant"
+                ]
+              }
+            },
+            {
+              "id": "neppashi",
+              "name": {
+                "value": "neppashi",
+                "synonyms": [
+                  "heat wave master"
+                ]
+              }
+            },
+            {
+              "id": "onsen",
+              "name": {
+                "value": "onsen",
+                "synonyms": [
+                  "hot spring"
+                ]
+              }
+            },
+            {
+              "id": "opgieting",
+              "name": {
+                "value": "opgieting"
+              }
+            },
+            {
+              "id": "par",
+              "name": {
+                "value": "par"
+              }
+            },
+            {
+              "id": "parenie",
+              "name": {
+                "value": "parenie"
+              }
+            },
+            {
+              "id": "parilka",
+              "name": {
+                "value": "parilka"
+              }
+            },
+            {
+              "id": "parilshchik",
+              "name": {
+                "value": "parilshchik"
+              }
+            },
+            {
+              "id": "parnaya",
+              "name": {
+                "value": "parnaya"
+              }
+            },
+            {
+              "id": "pefletti",
+              "name": {
+                "value": "pefletti"
+              }
+            },
+            {
+              "id": "pestemal",
+              "name": {
+                "value": "pestemal"
+              }
+            },
+            {
+              "id": "pirtininkas",
+              "name": {
+                "value": "pirtininkas"
+              }
+            },
+            {
+              "id": "pirtis",
+              "name": {
+                "value": "pirtis",
+                "synonyms": [
+                  "lithuanian sauna"
+                ]
+              }
+            },
+            {
+              "id": "pirtnieks",
+              "name": {
+                "value": "pirtnieks"
+              }
+            },
+            {
+              "id": "pirts",
+              "name": {
+                "value": "pirts",
+                "synonyms": [
+                  "latvian sauna"
+                ]
+              }
+            },
+            {
+              "id": "pirtsslota",
+              "name": {
+                "value": "pirtsslota",
+                "synonyms": [
+                  "bath whisk"
+                ]
+              }
+            },
+            {
+              "id": "plautai",
+              "name": {
+                "value": "plautai"
+              }
+            },
+            {
+              "id": "polok",
+              "name": {
+                "value": "polok"
+              }
+            },
+            {
+              "id": "predbannik",
+              "name": {
+                "value": "predbannik"
+              }
+            },
+            {
+              "id": "roryu",
+              "name": {
+                "value": "roryu"
+              }
+            },
+            {
+              "id": "rotenburo",
+              "name": {
+                "value": "rotenburo",
+                "synonyms": [
+                  "open air bath"
+                ]
+              }
+            },
+            {
+              "id": "ruheraum",
+              "name": {
+                "value": "ruheraum"
+              }
+            },
+            {
+              "id": "s_lyogkim_parom",
+              "name": {
+                "value": "s lyogkim parom"
+              }
+            },
+            {
+              "id": "sabun_baladi",
+              "name": {
+                "value": "sabun baladi"
+              }
+            },
+            {
+              "id": "sameshi",
+              "name": {
+                "value": "sameshi",
+                "synonyms": [
+                  "sauna meal"
+                ]
+              }
+            },
+            {
+              "id": "saun",
+              "name": {
+                "value": "saun"
+              }
+            },
+            {
+              "id": "sauna",
+              "name": {
+                "value": "sauna",
+                "synonyms": [
+                  "a sauna enthusiast"
+                ]
+              }
+            },
+            {
+              "id": "sauna_hatto",
+              "name": {
+                "value": "sauna hatto"
+              }
+            },
+            {
+              "id": "saunagang",
+              "name": {
+                "value": "saunagang"
+              }
+            },
+            {
+              "id": "saunagus",
+              "name": {
+                "value": "saunagus"
+              }
+            },
+            {
+              "id": "saunahattu",
+              "name": {
+                "value": "saunahattu"
+              }
+            },
+            {
+              "id": "saunahut",
+              "name": {
+                "value": "saunahut"
+              }
+            },
+            {
+              "id": "saunalava",
+              "name": {
+                "value": "saunalava"
+              }
+            },
+            {
+              "id": "saunameester",
+              "name": {
+                "value": "saunameester"
+              }
+            },
+            {
+              "id": "saunameister",
+              "name": {
+                "value": "saunameister"
+              }
+            },
+            {
+              "id": "saunatonttu",
+              "name": {
+                "value": "saunatonttu"
+              }
+            },
+            {
+              "id": "saunoa",
+              "name": {
+                "value": "saunoa"
+              }
+            },
+            {
+              "id": "savon_noir",
+              "name": {
+                "value": "savon noir"
+              }
+            },
+            {
+              "id": "savusauna",
+              "name": {
+                "value": "savusauna"
+              }
+            },
+            {
+              "id": "savvusann",
+              "name": {
+                "value": "savvusann"
+              }
+            },
+            {
+              "id": "sento",
+              "name": {
+                "value": "sento",
+                "synonyms": [
+                  "neighborhood public bathhouse"
+                ]
+              }
+            },
+            {
+              "id": "sesin",
+              "name": {
+                "value": "sesin"
+              }
+            },
+            {
+              "id": "shaika",
+              "name": {
+                "value": "shaika"
+              }
+            },
+            {
+              "id": "sicaklik",
+              "name": {
+                "value": "sicaklik"
+              }
+            },
+            {
+              "id": "sikhye",
+              "name": {
+                "value": "sikhye"
+              }
+            },
+            {
+              "id": "sogukluk",
+              "name": {
+                "value": "sogukluk"
+              }
+            },
+            {
+              "id": "strigilis",
+              "name": {
+                "value": "strigilis"
+              }
+            },
+            {
+              "id": "sudatorium",
+              "name": {
+                "value": "sudatorium",
+                "synonyms": [
+                  "vaulted sweating room"
+                ]
+              }
+            },
+            {
+              "id": "suitsusaun",
+              "name": {
+                "value": "suitsusaun"
+              }
+            },
+            {
+              "id": "sundlaug",
+              "name": {
+                "value": "sundlaug"
+              }
+            },
+            {
+              "id": "tauchbecken",
+              "name": {
+                "value": "tauchbecken"
+              }
+            },
+            {
+              "id": "teach_allais",
+              "name": {
+                "value": "teach allais"
+              }
+            },
+            {
+              "id": "tellak",
+              "name": {
+                "value": "tellak"
+              }
+            },
+            {
+              "id": "temazcal",
+              "name": {
+                "value": "temazcal",
+                "synonyms": [
+                  "mesoamerican sweat house"
+                ]
+              }
+            },
+            {
+              "id": "temazcalero",
+              "name": {
+                "value": "temazcalero"
+              }
+            },
+            {
+              "id": "temazcalli",
+              "name": {
+                "value": "temazcalli"
+              }
+            },
+            {
+              "id": "tenugui",
+              "name": {
+                "value": "tenugui"
+              }
+            },
+            {
+              "id": "tepidarium",
+              "name": {
+                "value": "tepidarium",
+                "synonyms": [
+                  "warm room"
+                ]
+              }
+            },
+            {
+              "id": "thermae",
+              "name": {
+                "value": "thermae"
+              }
+            },
+            {
+              "id": "totonou",
+              "name": {
+                "value": "totonou",
+                "synonyms": [
+                  "the settled"
+                ]
+              }
+            },
+            {
+              "id": "ttaemiri",
+              "name": {
+                "value": "ttaemiri"
+              }
+            },
+            {
+              "id": "vanojimas",
+              "name": {
+                "value": "vanojimas"
+              }
+            },
+            {
+              "id": "vanta",
+              "name": {
+                "value": "vanta"
+              }
+            },
+            {
+              "id": "vasta",
+              "name": {
+                "value": "vasta"
+              }
+            },
+            {
+              "id": "venik",
+              "name": {
+                "value": "venik"
+              }
+            },
+            {
+              "id": "viht",
+              "name": {
+                "value": "viht"
+              }
+            },
+            {
+              "id": "vihta",
+              "name": {
+                "value": "vihta"
+              }
+            },
+            {
+              "id": "vinyk",
+              "name": {
+                "value": "vinyk",
+                "synonyms": [
+                  "in a bathhouse"
+                ]
+              }
+            },
+            {
+              "id": "wedeln",
+              "name": {
+                "value": "wedeln"
+              }
+            },
+            {
+              "id": "wenik",
+              "name": {
+                "value": "wenik"
+              }
+            },
+            {
+              "id": "yangmeori",
+              "name": {
+                "value": "yangmeori",
+                "synonyms": [
+                  "sheep head"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "dialog": {
+      "intents": [
+        {
+          "name": "RoundAdviceIntent",
+          "delegationStrategy": "SKILL_RESPONSE",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "level",
+              "type": "ExperienceLevel",
+              "confirmationRequired": false,
+              "elicitationRequired": false,
+              "prompts": {}
+            },
+            {
+              "name": "saunaType",
+              "type": "SaunaType",
+              "confirmationRequired": false,
+              "elicitationRequired": false,
+              "prompts": {}
+            }
+          ]
+        },
+        {
+          "name": "HeaterSizeIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "length",
+              "type": "AMAZON.NUMBER",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Heater.length"
+              }
+            },
+            {
+              "name": "width",
+              "type": "AMAZON.NUMBER",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Heater.width"
+              }
+            },
+            {
+              "name": "height",
+              "type": "AMAZON.NUMBER",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Slot.Heater.height"
+              }
+            },
+            {
+              "name": "unit",
+              "type": "LengthUnit",
+              "confirmationRequired": false,
+              "elicitationRequired": false,
+              "prompts": {}
+            }
+          ]
+        }
+      ],
+      "delegationStrategy": "ALWAYS"
+    },
+    "prompts": [
+      {
+        "id": "Elicit.Slot.Heater.length",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "How long is the room inside, in feet? For example, say six feet. You can also say meters."
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.Heater.width",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "And how wide is it?"
+          }
+        ]
+      },
+      {
+        "id": "Elicit.Slot.Heater.height",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "And how high is the ceiling?"
+          }
+        ]
+      }
+    ]
+  }
+}

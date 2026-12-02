@@ -1,0 +1,43 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Sauna Coach by DIVELUX",
+          "summary": "Size a sauna heater for your room, plan your rounds, look up sauna words and convert Fahrenheit and Celsius.",
+          "description": "Sauna Coach answers the everyday questions of home sauna owners and sauna goers.\n\nHeater size: tell it the inside length, width and height of your sauna, or its volume in cubic feet or cubic meters, and it gives the electric heater power range that the heater makers' own rule of thumb suggests for a well insulated room (from 1 kW per 50 cubic feet to 1 kW per cubic meter). It uses the same method as the free DIVELUX Sauna Heater Size Calculator. Always check the size with the heater maker and have a licensed electrician check the circuit.\n\nRounds: tell it whether you are new to the sauna, a regular or a seasoned bather, and the kind of sauna (dry Finnish sauna, sauna with steam, Russian banya, steam room or infrared), and it suggests how many rounds, how long each one is, the cooling-off time and how much water to drink. To time a round, use the Alexa timer: \"Alexa, set a timer for 12 minutes.\"\n\nSauna words: ask what a word means, such as loyly, vihta, kiuas, banya, hammam or aufguss. The answers come from the open Sauna Glossary (145 words from 25 languages, CC BY 4.0).\n\nTemperature: convert Fahrenheit to Celsius and back.\n\nThis skill gives general information only. It is not medical advice and not a substitute for advice from your doctor; step out of the heat whenever you feel dizzy, sick or faint. The skill collects no personal information, asks for no permissions and has no purchases.\n\nMade by DIVELUX, a small family brand in Irvine, California that makes handmade wool felt sauna hats.",
+          "smallIconUri": "file://assets/en-US_smallIcon.png",
+          "largeIconUri": "file://assets/en-US_largeIcon.png",
+          "examplePhrases": [
+            "Alexa, open sauna coach",
+            "Alexa, ask sauna coach what size heater I need for six by five by seven feet",
+            "Alexa, ask sauna coach what does loyly mean"
+          ],
+          "keywords": ["sauna", "sauna heater", "heater size", "sauna timer", "sauna rounds", "banya", "loyly", "steam room", "celsius", "fahrenheit"],
+          "updatesDescription": ""
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "No account linking, permissions or devices are needed. Try: \"open sauna coach\", then \"my sauna is six by five by seven feet\" (heater size; Alexa asks for any missing dimension), \"my sauna is 300 cubic feet\", \"how long should a beginner stay in the sauna\" (Alexa asks the experience level if not given), \"how long should a seasoned bather stay in the steam room\", \"what does loyly mean\", \"what is a vihta\", \"convert 175 degrees fahrenheit\", \"what is 80 celsius in fahrenheit\". For timing a round the skill tells the user to set a regular Alexa timer after leaving the skill; it does not use the Timers API.",
+      "category": "EDUCATION_AND_REFERENCE",
+      "distributionCountries": ["US"]
+    },
+    "apis": {
+      "custom": {}
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "en-US": {
+          "privacyPolicyUrl": "https://diveluxsaunahat.com/pages/sauna-tools#alexa-privacy",
+          "termsOfUseUrl": "https://diveluxsaunahat.com/pages/sauna-tools#alexa-terms"
+        }
+      }
+    }
+  }
+}
