@@ -13,14 +13,27 @@
             "Alexa, ask sauna coach what size heater I need for six by five by seven feet",
             "Alexa, ask sauna coach what does loyly mean"
           ],
-          "keywords": ["sauna", "sauna heater", "heater size", "sauna timer", "sauna rounds", "banya", "loyly", "steam room", "celsius", "fahrenheit"],
+          "keywords": [
+            "sauna",
+            "sauna heater",
+            "heater size",
+            "sauna timer",
+            "sauna rounds",
+            "banya",
+            "loyly",
+            "steam room",
+            "celsius",
+            "fahrenheit"
+          ],
           "updatesDescription": ""
         }
       },
       "isAvailableWorldwide": false,
-      "testingInstructions": "No account linking, permissions or devices are needed. Try: \"open sauna coach\", then \"my sauna is six by five by seven feet\" (heater size; Alexa asks for any missing dimension), \"my sauna is 300 cubic feet\", \"how long should a beginner stay in the sauna\" (Alexa asks the experience level if not given), \"how long should a seasoned bather stay in the steam room\", \"what does loyly mean\", \"what is a vihta\", \"convert 175 degrees fahrenheit\", \"what is 80 celsius in fahrenheit\". For timing a round the skill tells the user to set a regular Alexa timer after leaving the skill; it does not use the Timers API.",
+      "testingInstructions": "No account linking, permissions or devices are needed. Try: \"open sauna coach\", then \"my sauna is six by five by seven feet\" (heater size; Alexa asks for any missing dimension), \"my sauna is 300 cubic feet\", \"how long should a beginner stay in the sauna\" (Alexa asks the experience level if not given), \"how long should a seasoned bather stay in the steam room\", \"what does loyly mean\", \"what is a vihta\", \"convert 175 degrees fahrenheit\", \"what is 80 celsius in fahrenheit\". For timing a round the skill tells the user to set a regular Alexa timer after leaving the skill; it does not use the Timers API. Brand: DIVELUX is the developer's own brand. This developer account belongs to DIVELUX Inc., the applicant for the DIVELUX trademark (USPTO serial 50141127, https://tsdr.uspto.gov/#caseNumber=50141127&caseType=SERIAL_NO&searchType=statusSearch) and the owner of https://diveluxsaunahat.com, where the skill's privacy policy and terms of use are published. Contact: hello@diveluxsaunahat.com.",
       "category": "EDUCATION_AND_REFERENCE",
-      "distributionCountries": ["US"]
+      "distributionCountries": [
+        "US"
+      ]
     },
     "apis": {
       "custom": {}
