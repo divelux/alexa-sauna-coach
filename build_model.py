@@ -106,6 +106,13 @@ def main():
                             'my sauna is {length} by {width} {unit}',
                             'what heater do I need for a {length} by {width} {unit} sauna',
                             'what size heater for a {length} by {width} by {height} {unit} room',
+                            'what size heater I need for {length} by {width} by {height} {unit}',
+                            'what size heater I need for {length} by {width} by {height}',
+                            'what size heater do I need for {length} by {width} by {height} {unit}',
+                            'what size heater do I need for a {length} by {width} by {height} {unit} sauna',
+                            'what size heater I need for a {length} by {width} by {height} {unit} sauna',
+                            'what size heater for {length} by {width} by {height} {unit}',
+                            'how big a heater for {length} by {width} by {height} {unit}',
                         ],
                     },
                     {

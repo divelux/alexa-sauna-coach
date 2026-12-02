@@ -173,6 +173,10 @@ const RoundAdviceIntentHandler = {
 };
 
 // ---------- 3. glossary ----------
+const NON_LATIN = /[^\u0000-\u024F\u2010-\u203A\u00B0]/;
+function sayable(s) {
+  return String(s).replace(/\s*[^\u0000-\u024F\u2010-\u203A\u00B0\s]+/g, '').replace(/\s+([,.;:])/g, '$1').trim();
+}
 function findTerm(handlerInput) {
   const id = slotId(handlerInput, 'term');
   if (id && glossary.terms[id]) return glossary.terms[id];
@@ -195,7 +199,9 @@ const GlossaryIntentHandler = {
         'Try words like loyly, vihta, kiuas, banya, hammam or aufguss.');
     }
     const parts = rows.slice(0, 2).map(function (r) {
-      return esc(r.spoken) + ', a ' + esc(r.language) + ' word: ' + esc(r.meaning).replace(/\.?$/, '.') + (r.notes ? ' ' + esc(r.notes) : '');
+      // Speech stays in Latin script (en-US voice); notes that quote other scripts go to the card only.
+      const notes = r.notes && !NON_LATIN.test(r.notes) ? ' ' + esc(r.notes) : '';
+      return esc(sayable(r.spoken)) + ', a ' + esc(r.language) + ' word: ' + esc(sayable(r.meaning)).replace(/\.?$/, '.') + notes;
     });
     const card = rows.map(function (r) { return r.term + ' (' + r.language + '): ' + r.meaning + (r.notes ? ' ' + r.notes : ''); }).join('\n') +
       '\nSource: Sauna Glossary by DIVELUX, CC BY 4.0.';

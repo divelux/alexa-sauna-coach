@@ -100,6 +100,14 @@ t('session ended', env('SessionEndedRequest'), function (o) { assert(o.response)
     try { const o = await run(c.e); c.check(o); console.log('ok  ', c.name); }
     catch (err) { fail++; console.log('FAIL', c.name, '-', err.message); }
   }
+  // Glossary speech must stay in Latin script for the en-US voice (all terms).
+  const terms = Object.keys(require('../lambda/glossary.json').terms);
+  let bad = [];
+  for (const id of terms) {
+    const o = await run(env('IntentRequest', 'GlossaryIntent', { term: { value: id, id: id } }));
+    if (/[^\u0000-\u024F\u2010-\u203A\u00B0]/.test(say(o)) || /\s[,.;:]/.test(say(o).replace(/<[^>]+>/g, ''))) bad.push(id);
+  }
+  if (bad.length) { fail++; console.log('FAIL glossary speech script -', bad.join(', ')); } else console.log('ok   glossary speech Latin-only for', terms.length, 'terms');
   // Every answer that keeps the session open must ask a question and carry a reprompt (certification rule).
   console.log(fail ? fail + ' failed' : 'all ' + cases.length + ' passed');
   process.exit(fail ? 1 : 0);
